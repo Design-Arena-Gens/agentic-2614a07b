@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "framework": "nextjs",
+  "ignoreCommand": "",
+  "env": {
+    "NEXT_PUBLIC_SITE_URL": "https://agentic-2614a07b.vercel.app"
+  }
+}
